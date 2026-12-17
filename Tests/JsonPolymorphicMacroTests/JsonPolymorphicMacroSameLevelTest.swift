@@ -94,8 +94,6 @@ final class JsonPolymorphicMacroSameLevelTest: XCTestCase {
             struct BetslipResponseTest: Decodable {
                 let id: String?
 
-
-
                 let state: BetslipBaseState?
 
                 enum CodingKeys: String, CodingKey {
@@ -149,8 +147,6 @@ final class JsonPolymorphicMacroSameLevelTest: XCTestCase {
                 let betContextModes: [BetContextMode]?
                 let combinations: [BetslipCombination]?
 
-
-
                 private(set) var selections: [BetslipBaseState]?
 
                 enum CodingKeys: String, CodingKey {
@@ -173,14 +169,18 @@ final class JsonPolymorphicMacroSameLevelTest: XCTestCase {
                     switch dummyItem?.type {
                     case "Selection.Mutliple":
                         if let instance = try? nestedContainerselections.decode(BetslipMultipleSelection.self) {
-                        selectionsInstance.append(instance)}
+                        selectionsInstance.append(instance)
+                }
                     case "Selection.Single":
                         if let instance = try? nestedContainerselections.decode(BetslipSingleSelection.self) {
-                        selectionsInstance.append(instance)}
+                        selectionsInstance.append(instance)
+                }
                     default:
                         _ = try? nestedContainerselections.decode(DummyBetslipState.self)
                         selections = nil
-                    }}}
+                    }
+                }
+                }
                     self.selections = selectionsInstance
                 }
                 
@@ -220,8 +220,6 @@ final class JsonPolymorphicMacroSameLevelTest: XCTestCase {
                 let changesDetected: Bool?
                 let betContextModes: [BetContextMode]?
 
-
-
                 private(set) var selections: [BetslipBaseSelection]?
 
                 private(set) var combinations: [BetslipBaseCombination]?
@@ -245,14 +243,18 @@ final class JsonPolymorphicMacroSameLevelTest: XCTestCase {
                     switch dummyItem?.type {
                     case "Selection.Mutliple":
                         if let instance = try? nestedContainerselections.decode(BetslipMultipleSelection.self) {
-                        selectionsInstance.append(instance)}
+                        selectionsInstance.append(instance)
+                }
                     case "Selection.Single":
                         if let instance = try? nestedContainerselections.decode(BetslipSingleSelection.self) {
-                        selectionsInstance.append(instance)}
+                        selectionsInstance.append(instance)
+                }
                     default:
                         _ = try? nestedContainerselections.decode(DummyBetslipState.self)
                         selections = nil
-                    }}}
+                    }
+                }
+                }
                     self.selections = selectionsInstance
                     let dummyModelcombinations = try? values.decodeIfPresent([DummyBetslipState].self, forKey: .combinations)
                     var combinationsInstance: [BetslipBaseCombination] = []
@@ -262,14 +264,18 @@ final class JsonPolymorphicMacroSameLevelTest: XCTestCase {
                     switch dummyItem?.type {
                     case "Selection.Mutliple":
                         if let instance = try? nestedContainercombinations.decode(BetslipMultipleCombination.self) {
-                        combinationsInstance.append(instance)}
+                        combinationsInstance.append(instance)
+                }
                     case "Selection.Single":
                         if let instance = try? nestedContainercombinations.decode(BetslipSingleCombination.self) {
-                        combinationsInstance.append(instance)}
+                        combinationsInstance.append(instance)
+                }
                     default:
                         _ = try? nestedContainercombinations.decode(DummyBetslipState.self)
                         combinations = nil
-                    }}}
+                    }
+                }
+                }
                     self.combinations = combinationsInstance
                 }
                 
@@ -309,8 +315,6 @@ final class JsonPolymorphicMacroSameLevelTest: XCTestCase {
                 let changesDetected: Bool?
                 let betContextModes: [BetContextMode]?
 
-
-
                 let selections: BetslipBaseSelection?
 
                 private(set) var combinations: [BetslipBaseCombination]?
@@ -343,14 +347,18 @@ final class JsonPolymorphicMacroSameLevelTest: XCTestCase {
                     switch dummyItem?.type {
                     case "Selection.Mutliple":
                         if let instance = try? nestedContainercombinations.decode(BetslipMultipleCombination.self) {
-                        combinationsInstance.append(instance)}
+                        combinationsInstance.append(instance)
+                }
                     case "Selection.Single":
                         if let instance = try? nestedContainercombinations.decode(BetslipSingleCombination.self) {
-                        combinationsInstance.append(instance)}
+                        combinationsInstance.append(instance)
+                }
                     default:
                         _ = try? nestedContainercombinations.decode(DummyBetslipState.self)
                         combinations = nil
-                    }}}
+                    }
+                }
+                }
                     self.combinations = combinationsInstance
                 }
                 
@@ -387,8 +395,6 @@ final class JsonPolymorphicMacroSameLevelTest: XCTestCase {
                 let betContextModes: [BetContextMode]?
                 let combinations: [BetslipCombination]?
 
-
-
                 private(set) var selections: [BetslipBaseSelection]?
 
                 let type: String?
@@ -415,14 +421,18 @@ final class JsonPolymorphicMacroSameLevelTest: XCTestCase {
                     switch dummyItem?.type {
                     case "Selection.Mutliple":
                         if let instance = try? nestedContainerselections.decode(BetslipMultipleSelection.self) {
-                        selectionsInstance.append(instance)}
+                        selectionsInstance.append(instance)
+                }
                     case "Selection.Single":
                         if let instance = try? nestedContainerselections.decode(BetslipSingleSelection.self) {
-                        selectionsInstance.append(instance)}
+                        selectionsInstance.append(instance)
+                }
                     default:
                         _ = try? nestedContainerselections.decode(DummyBetslipState.self)
                         selections = nil
-                    }}}
+                    }
+                }
+                }
                     self.selections = selectionsInstance
                 }
                 
@@ -459,8 +469,6 @@ final class JsonPolymorphicMacroSameLevelTest: XCTestCase {
                 let betContextModes: [BetContextMode]?
                 let combinations: [BetslipCombination]?
 
-
-
                 private(set) var selections: [BetslipBaseSelection]?
 
                 let type: String?
@@ -495,14 +503,18 @@ final class JsonPolymorphicMacroSameLevelTest: XCTestCase {
                     switch dummyItem?.type {
                     case "Selection.Mutliple":
                         if let instance = try? nestedContainerselections.decode(BetslipMultipleSelection.self) {
-                        selectionsInstance.append(instance)}
+                        selectionsInstance.append(instance)
+                }
                     case "Selection.Single":
                         if let instance = try? nestedContainerselections.decode(BetslipSingleSelection.self) {
-                        selectionsInstance.append(instance)}
+                        selectionsInstance.append(instance)
+                }
                     default:
                         _ = try? nestedContainerselections.decode(DummyBetslipState.self)
                         selections = nil
-                    }}}
+                    }
+                }
+                }
                     self.selections = selectionsInstance
                 }
 
@@ -536,8 +548,6 @@ final class JsonPolymorphicMacroSameLevelTest: XCTestCase {
             class BetslipStateInputTest: BetslipBaseState {
                 let changesDetected: Bool?
 
-
-
                 private(set) var selections: [BetslipBaseSelection]?
 
                 enum CodingKeys: String, CodingKey {
@@ -556,14 +566,18 @@ final class JsonPolymorphicMacroSameLevelTest: XCTestCase {
                     switch dummyItem?.type {
                     case "Selection.Mutliple":
                         if let instance = try? nestedContainerselections.decode(BetslipMultipleSelection.self) {
-                        selectionsInstance.append(instance)}
+                        selectionsInstance.append(instance)
+                }
                     case "Selection.Single":
                         if let instance = try? nestedContainerselections.decode(BetslipSingleSelection.self) {
-                        selectionsInstance.append(instance)}
+                        selectionsInstance.append(instance)
+                }
                     default:
                         _ = try? nestedContainerselections.decode(DummyBetslipState.self)
                         selections = nil
-                    }}}
+                    }
+                }
+                }
                     self.selections = selectionsInstance
                     try super.init(from: decoder)
                 }
