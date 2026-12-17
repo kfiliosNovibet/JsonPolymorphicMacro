@@ -31,8 +31,6 @@ final class JsonPolymorphicMacroTests: XCTestCase {
             class OpenPolyResponse: Decodable {
                 let cities: [String:String?]?
 
-            
-            
                 let content: Response?
 
                 let type: String?
@@ -82,8 +80,6 @@ final class JsonPolymorphicMacroTests: XCTestCase {
             final class PolyResponse: Decodable {
                 let cities: [String:String?]?
 
-            
-            
                 let content: Response?
 
                 let type: String?
@@ -133,8 +129,6 @@ final class JsonPolymorphicMacroTests: XCTestCase {
             struct PolyResponse: Decodable {
                 let cities: [String:String?]?
 
-            
-            
                 let content: Response?
 
                 let type: String?
@@ -184,8 +178,6 @@ final class JsonPolymorphicMacroTests: XCTestCase {
             struct PolyResponse: Decodable {
                 let cities: [String:String]?
 
-            
-            
                 let content: Response?
 
                 let type: String?
@@ -235,8 +227,6 @@ final class JsonPolymorphicMacroTests: XCTestCase {
             struct PolyResponse {
                 let cities: [String]?
 
-            
-            
                 let content: Response?
 
                 let type: String?
@@ -286,8 +276,6 @@ final class JsonPolymorphicMacroTests: XCTestCase {
             struct PolyResponse {
                 let cities: [String?]?
 
-            
-            
                 let content: Response?
 
                 let type: String?
@@ -339,8 +327,6 @@ final class JsonPolymorphicMacroTests: XCTestCase {
                 let name: String?
                 let a: String?
 
-            
-            
                 let content: Response?
 
                 let type: String?
@@ -369,7 +355,6 @@ final class JsonPolymorphicMacroTests: XCTestCase {
                     }
                 }
             }
-
             """,
             macros: testMacros
         )
@@ -399,8 +384,6 @@ final class JsonPolymorphicMacroTests: XCTestCase {
                 let name: String?
                 let a: String?
 
-            
-            
                 let content: Response?
 
                 let type: String?
@@ -459,8 +442,6 @@ final class JsonPolymorphicMacroTests: XCTestCase {
             expandedSource: """
             struct PolyResponse2: Decodable {
                 let cities: [String]?
-
-
 
                 let content: Response?
 
@@ -527,8 +508,6 @@ final class JsonPolymorphicMacroTests: XCTestCase {
             struct PolyResponse2: Decodable {
                 let cities: [String]?
 
-
-
                 let content: Response?
 
                 let type: String?
@@ -582,8 +561,6 @@ final class JsonPolymorphicMacroTests: XCTestCase {
             expandedSource: """
             struct PolyResponse2: Decodable {
                 let cities: [String]?
-
-
 
                 let content: Response?
 
@@ -643,8 +620,6 @@ final class JsonPolymorphicMacroTests: XCTestCase {
             expandedSource: """
             class OpenPolyResponse: Decodable {
                 let cities: [String:String?]?
-
-
 
                 let content: Response?
 
